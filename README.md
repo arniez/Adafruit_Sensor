@@ -204,8 +204,6 @@ Similarly, we can get the basic technical capabilities of this sensor with the f
 
 ```
  sensor_t sensor;
- 
- sensor_t sensor;
  tsl.getSensor(&sensor);
 
  /* Display the sensor details */
